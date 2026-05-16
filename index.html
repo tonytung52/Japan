@@ -1,0 +1,330 @@
+# Japan
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>日本千年傳統的現代蛻變：長良川鸕鶿捕魚與白川鄉的文化新紀元</title>
+    <style>
+        :root {
+            --bg-color: #faf8f5;
+            --text-color: #2c3e50;
+            --primary-dark: #0f1c2c;
+            --accent-gold: #c9a054;
+            --accent-orange: #d35400;
+            --card-bg: #ffffff;
+            --border-light: #e6e6e6;
+            --placeholder-gray: #eef2f5;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'PingFang TC', 'Heiti TC', 'Microsoft JhengHei', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.8;
+            padding-bottom: 60px;
+        }
+
+        header {
+            position: relative;
+            /* 預設高質感深夜漸層，可自由替換後方的 header-bg.jpg */
+            background: linear-gradient(rgba(15, 28, 44, 0.8), rgba(15, 28, 44, 0.95)), 
+                        url('images/header-bg.jpg') no-repeat center center/cover;
+            color: #ffffff;
+            text-align: center;
+            padding: 120px 20px;
+        }
+
+        .header-content {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        header h1 {
+            font-size: 2.6rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+            color: #ffffff;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+        }
+
+        header p {
+            font-size: 1.2rem;
+            color: #d1d8e0;
+            max-width: 700px;
+            margin: 0 auto;
+            letter-spacing: 1px;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+
+        .intro-section {
+            background-color: var(--card-bg);
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+            margin-bottom: 50px;
+            border-left: 5px solid var(--accent-gold);
+        }
+
+        .intro-section h2 {
+            color: var(--primary-dark);
+            margin-bottom: 15px;
+            font-size: 1.8rem;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            color: var(--primary-dark);
+            margin-bottom: 40px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 3px;
+            background-color: var(--accent-gold);
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 40px;
+            margin-bottom: 60px;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.03);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid var(--border-light);
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+        }
+
+        .card-image {
+            height: 240px;
+            overflow: hidden;
+            background: linear-gradient(135deg, #eef2f5, #d9e2ec);
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .card-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            position: absolute;
+            top: 0;
+            left: 0;
+            transition: transform 0.5s ease;
+        }
+
+        .card:hover .card-image img {
+            transform: scale(1.05);
+        }
+
+        .card-content {
+            padding: 30px;
+        }
+
+        .card-tag {
+            display: inline-block;
+            background-color: rgba(201, 160, 84, 0.1);
+            color: var(--accent-gold);
+            font-size: 0.85rem;
+            font-weight: 600;
+            padding: 3px 12px;
+            border-radius: 20px;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            color: var(--primary-dark);
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            font-size: 1rem;
+            color: #555;
+            text-align: justify;
+        }
+
+        .highlight-banner {
+            background: linear-gradient(135deg, var(--primary-dark), #1a304a);
+            color: #ffffff;
+            border-radius: 12px;
+            padding: 50px;
+            margin-bottom: 60px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .highlight-text h2 {
+            color: var(--accent-gold);
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+        }
+
+        .highlight-text p {
+            color: #d1d8e0;
+            font-size: 1.05rem;
+        }
+
+        .highlight-image {
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+            height: 300px;
+            background: linear-gradient(135deg, #1a304a, #2c4a6f);
+            position: relative;
+        }
+
+        .highlight-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            position: absolute;
+            top: 0;
+            left: 0;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            background-color: var(--primary-dark);
+            color: #a0a0a0;
+            font-size: 0.9rem;
+            border-top: 3px solid var(--accent-gold);
+        }
+
+        footer strong {
+            color: #ffffff;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+            .highlight-banner {
+                grid-template-columns: 1fr;
+                padding: 30px;
+            }
+            .highlight-image {
+                height: 220px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-content">
+            <h1>日本千年傳統的現代蛻變</h1>
+            <p>長良川鸕鶿捕魚與白川鄉，如何以設計與款待精神邁向文化新紀元</p>
+        </div>
+    </header>
+
+    <div class="container">
+        
+        <section class="intro-section">
+            <h2>織田信長的「款待精神」傳承</h2>
+            <p>
+                在日本岐阜縣的長良川，延綿了超過 1300 年的「鸕鶿捕魚（鵜飼）」不只是一種古老的漁法，更是戰國名將織田信長好客哲學的完美體現。當年信長給予鸕鶿匠（鵜匠）官方職稱與俸祿，並以此作為款待重要貴賓的頂級娛樂。時至今日，這份精緻的「款待精神（Omotenashi）」透過現代工業設計重新包裝，正以全新的奢華姿態迎接全球旅客。
+            </p>
+        </section>
+
+        <h2 class="section-title">核心文化與轉型亮點</h2>
+
+        <div class="grid">
+            
+            <!-- Card 1 -->
+            <div class="card">
+                <div class="card-image">
+                    <!-- 請將水戶岡銳治設計的豪華觀光船照片命名為 cormorant-boat.jpg 放入 images 資料夾 -->
+                    <img src="images/cormorant-boat.jpg" alt="水戶岡銳治設計之長良川豪華觀光船">
+                </div>
+                <div class="card-content">
+                    <span class="card-tag">現代頂級工藝</span>
+                    <h3>水戶岡銳治打造頂級觀光船</h3>
+                    <p>
+                        為了將這項古老技藝升級為國際頂級觀光體驗，當地特別邀請了設計出「九州七星號」豪華列車的日本當代工業設計大師——水戶岡銳治（Eiji Mitooka）親自操刀。全新打造的重金頂級遊覽觀光船，完美融合美濃和紙、飛驒高級木材與極致漆器工藝，讓遊客在一邊品嚐高級會席料理的同時，一邊於水面上近距離感受震撼的歷史演出。
+                    </p>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="card">
+                <div class="card-image">
+                    <!-- 請將傳統鸕鶿捕魚（鵜匠與篝火）照片命名為 cormorant-fishing.jpg 放入 images 資料夾 -->
+                    <img src="images/cormorant-fishing.jpg" alt="長良川夜間鸕鶿捕魚傳統技藝">
+                </div>
+                <div class="card-content">
+                    <span class="card-tag">世界遺產爭輝</span>
+                    <h3>日韓無形文化資產的試金石</h3>
+                    <p>
+                        傳統技藝要走向下一個紀元，品牌的國際化至關重要。日本正全力推動將長良川鸕鶿捕魚申請為聯合國教科文組織（UNESCO）的無形文化遺產。這不僅是一場與韓國知名「濟州海女」傳統漁法相互輝映的文化爭奪戰，更是一次將夕陽漁業轉型為全球頂級文化IP的歷史契機，保護了人文更保護了清流生態。
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Highlight Banner -->
+        <div class="highlight-banner">
+            <div class="highlight-text">
+                <h2>串聯黃金觀光軸線：長良川 × 白川鄉</h2>
+                <p>
+                    這項文化升級計畫最成功之處，在於它完美整合了岐阜縣的區域旅遊。名揚國際的世界文化遺產「白川鄉」每年吸引數百萬觀光客前來欣賞夢幻的合掌造建築。現在，遊客能白天漫步於山林間的童話古落，夜晚來到長良川體驗如夢似幻的鸕鶿捕魚火光，一山一水相互呼應，共同構築出日本文化觀光的黃金新紀元。
+                </p>
+            </div>
+            <div class="highlight-image">
+                <!-- 請將白川鄉合掌村照片命名為 shirakawago.jpg 放入 images 資料夾 -->
+                <img src="images/shirakawago.jpg" alt="世界文化遺產白川鄉合掌村聚落">
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 日本傳統文化觀光轉型專案. Designed for <strong>GitHub Pages</strong>.</p>
+    </footer>
+
+</body>
+</html>
+你的專案根目錄/
+│
+├── index.html (上方這段程式碼)
+└── images/
+    ├── header-bg.jpg         (大圖：長良川夜色或岐阜清流)
+    ├── cormorant-boat.jpg    (卡片1：水戶岡銳治設計的木質觀光船)
+    ├── cormorant-fishing.jpg (卡片2：鵜匠在篝火下牽引鸕鶿的歷史畫面)
+    └── shirakawago.jpg       (橫幅：白川鄉合掌村景觀)
